@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - ScreenPilotAI/**
+      - ScreenPilotAI_Android_round12.zip
       - .github/workflows/build.yml
 permissions:
   contents: write
@@ -16,6 +16,8 @@ jobs:
       KEYSTORE_ALIAS: androiddebugkey
     steps:
       - uses: actions/checkout@v4
+      - name: Unzip project
+        run: unzip -oq ScreenPilotAI_Android_round12.zip -x '.github/workflows/build.yml'
       - name: Restore signing key
         env:
           KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
