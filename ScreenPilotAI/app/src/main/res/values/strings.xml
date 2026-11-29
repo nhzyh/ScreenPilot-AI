@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ScreenPilot AI</string>
+    <string name="service_label">ScreenPilot AI 操控服务</string>
+    <string name="accessibility_desc">让 ScreenPilot AI 读取屏幕内容，并按你的指令代替你点击、输入、滚动和返回。执行过程中屏幕上会显示“停止”按钮，付款、删除、发送等敏感操作会先请你确认。</string>
+</resources>
